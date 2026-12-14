@@ -4,13 +4,13 @@
   "aaaOasVal": 0.48,
   "hyVal": 3.76,
   "ismVal": 0.0,
-  "vixVal": 23.25,
+  "vixVal": 22.82,
   "vxnVal": 31.02,
   "capeVal": 36.6,
   "cpiVal": 337.196,
   "t10yVal": 4.93,
-  "brentVal": 0.0,
+  "brentVal": 84.16,
   "status": "極端風險",
   "aiContent": "AI 分析生成失敗：503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
-  "timestamp": "2026/12/13 09:42:29"
+  "timestamp": "2026/12/14 10:01:47"
 }
