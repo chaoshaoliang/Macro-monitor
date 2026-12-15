@@ -1,16 +1,16 @@
 {
-  "igVal": 1.09,
+  "igVal": 1.12,
   "t10y2yVal": 0.14,
-  "aaaOasVal": 0.48,
-  "hyVal": 3.76,
+  "aaaOasVal": 0.5,
+  "hyVal": 3.8,
   "ismVal": 0.0,
-  "vixVal": 22.82,
-  "vxnVal": 31.02,
+  "vixVal": 25.03,
+  "vxnVal": 32.15,
   "capeVal": 36.6,
   "cpiVal": 337.196,
-  "t10yVal": 4.93,
-  "brentVal": 84.16,
+  "t10yVal": 4.88,
+  "brentVal": 81.92,
   "status": "極端風險",
   "aiContent": "AI 分析生成失敗：503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
-  "timestamp": "2026/12/14 10:01:47"
+  "timestamp": "2026/12/15 16:05:26"
 }
